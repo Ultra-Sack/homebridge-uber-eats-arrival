@@ -1,0 +1,12 @@
+{
+  "name": "homebridge-uber-eats-arrival",
+  "displayName": "Uber Eats Arrival",
+  "version": "1.0.0",
+  "description": "A HomeKit switch that turns on when your Uber Eats courier is arriving (unofficial).",
+  "main": "src/index.js",
+  "keywords": ["homebridge-plugin", "uber eats", "delivery"],
+  "license": "MIT",
+  "files": ["src", "config.schema.json", "README.md"],
+  "engines": { "node": "^20 || ^22 || ^24", "homebridge": "^1.8.0 || ^2.0.0" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
